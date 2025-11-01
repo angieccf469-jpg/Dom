@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tienda Beauty — Productos de belleza</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">BeautyShop</div>
+    <nav class="nav">
+      <a href="#productos">Productos</a>
+      <a href="#control">Control visual</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="control" class="control-panel">
+        
+      <h2>BeautyShop</h2>
+      <div class="controls">
+        <label>Mostrar tarjetas: <input id="toggle-cards" type="checkbox" checked></label>
+        <label>Tamaño fuente:
+          <select id="font-size">
+            <option value="14">Pequeña</option>
+            <option value="16" selected>Media</option>
+            <option value="18">Grande</option>
+          </select>
+        </label>
+        <label>Modo:
+          <select id="theme-select">
+            <option value="light">Claro</option>
+            <option value="dark">Oscuro</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section id="productos" class="products">
+      <h2>Nuestros favoritos</h2>
+      <div class="carousel-mini" aria-label="mini carrusel">
+        <button class="cbtn prev">‹</button>
+        <div class="carousel-track">
+          <img src="imagen.avif" alt="promo 1">
+          <img src="tienda.jpg" alt="promo 2">
+          <img src="visual-belleza-6.jpg" alt="promo 3">
+        </div>
+      </div>
+<br></br>
+      <div class="cards-grid" id="cardsGrid">
+        <!-- Card 1 -->
+        <article class="card">
+          <img src="serum.webp" alt="Serum facial">
+          <h3>Serum iluminador</h3>
+          <p class="price">$35.000</p>
+          <form class="buy-form">
+            <label>Cantidad
+              <input type="number" name="qty" value="1" min="1">
+            </label>
+            <label>Color
+              <select name="color">
+                <option>Transparente</option>
+                <option>Rosado</option>
+              </select>
+            </label>
+            <button type="button" class="add-cart">Añadir al carrito</button>
+          </form>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card">
+          <img src="nutri.jpg" alt="Mascarilla">
+          <h3>Mascarilla nutritiva</h3>
+          <p class="price">$22.000</p>
+          <form class="buy-form">
+            <label>Cantidad
+              <input type="number" name="qty" value="1" min="1">
+            </label>
+            <label>Color
+              <select name="color">
+                <option>Transparente</option>
+                <option>Rosado</option>
+              </select>
+            </label>
+            <button type="button" class="add-cart">Añadir al carrito</button>
+          </form>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card">
+          <img src="lip.png" alt="Lip tint">
+          <h3>Lip tint</h3>
+          <p class="price">$18.000</p>
+          <form class="buy-form">
+            <label>Cantidad
+              <input type="number" name="qty" value="1" min="1">
+            </label>
+              <label>Color
+              <select name="color">
+                <option>Transparente</option>
+                <option>Rosado</option>
+              </select>
+            </label>
+            <button type="button" class="add-cart">Añadir al carrito</button>
+          </form>
+        </article>
+
+        <!-- Card 4 -->
+         <article class="card">
+          <img src="labial.webp" alt="Lip tint">
+          <h3>Labial mac</h3>
+          <p class="price">$20.000</p>
+          <form class="buy-form">
+            <label>Cantidad
+              <input type="number" name="qty" value="1" min="1">
+            </label>
+              <label>Color
+              <select name="color">
+                <option>Transparente</option>
+                <option>Rosado</option>
+              </select>
+            </label>
+            <button type="button" class="add-cart">Añadir al carrito</button>
+          </form>
+        </article>
+<!-- cards en la parte de abajo 1 -->
+<article class="card">
+  <img src="brochas.webp" alt="Crema facial">
+  <h3>Brochas mac</h3>
+  <p class="price">$28.000</p>
+  <form class="buy-form">
+    <label>Cantidad
+      <input type="number" name="qty" value="1" min="1">
+    </label>
+    <label>Color
+      <select name="color">
+        <option>Blanco</option>
+        <option>Rosa</option>
+      </select>
+    </label>
+    <button type="button" class="add-cart">Añadir al carrito</button>
+  </form>
+</article>
+<!-- cards en la parte de abajo 2 -->
+<article class="card">
+  <img src="sombras.png" alt="Crema facial">
+  <h3>Sombras</h3>
+  <p class="price">$40.000</p>
+  <form class="buy-form">
+    <label>Cantidad
+      <input type="number" name="qty" value="1" min="1">
+    </label>
+    <label>Color
+      <select name="color">
+        <option>Blanco</option>
+        <option>Rosa</option>
+      </select>
+    </label>
+    <button type="button" class="add-cart">Añadir al carrito</button>
+  </form>
+</article>
+<!-- cards en la parte de abajo 3 -->
+ <article class="card">
+  <img src="cejas.webp" alt="Crema facial">
+  <h3>Betun cejas</h3>
+  <p class="price">$20.000</p>
+  <form class="buy-form">
+    <label>Cantidad
+      <input type="number" name="qty" value="1" min="1">
+    </label>
+    <label>Color
+      <select name="color">
+        <option>Blanco</option>
+        <option>Rosa</option>
+      </select>
+    </label>
+    <button type="button" class="add-cart">Añadir al carrito</button>
+  </form>
+</article>
+<!-- cards en la parte de abajo 4 -->
+ <article class="card">
+  <img src="protector.jpg" alt="Crema facial">
+  <h3>Protector solar</h3>
+  <p class="price">$45.000</p>
+  <form class="buy-form">
+    <label>Cantidad
+      <input type="number" name="qty" value="1" min="1">
+    </label>
+    <label>Color
+      <select name="color">
+        <option>Blanco</option>
+        <option>Rosa</option>
+      </select>
+    </label>
+    <button type="button" class="add-cart">Añadir al carrito</button>
+  </form>
+</article>
+</section>
+</div> 
+
+    <section id="mapa" class="map-section">
+      <h2>Encuéntranos</h2>
+      <div class="map-wrapper">
+        <!-- direccion -->
+     <iframe
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.8874698297137!2d-74.09912692418924!3d4.657469842106804!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9a1c8a6b7a97%3A0x3a9a5378b2f6b5b0!2sCentro%20Comercial%20Gran%20Estaci%C3%B3n!5e0!3m2!1ses-419!2sco!4v1730416212345!5m2!1ses-419!2sco"
+  width="100%"
+  height="400"
+  style="border:0; border-radius:15px;"
+  allowfullscreen=""
+  loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bottom-menu">
+    <nav>
+      <button class="bm">Inicio</button>
+      <button class="bm">Categorías</button>
+      <button class="bm">Carrito</button>
+      <button class="bm">Perfil</button>
+    </nav>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <!-- ====== FORMULARIO DE CONTACTO ====== -->
+<section id="contacto" class="contact-section">
+  <h2>Contáctanos</h2>
+  <p>¿Quieres más información o hacer tu pedido? ¡Escríbenos aquí! 💌</p>
+
+  <form id="contact-form" class="contact-form">
+    <input type="text" name="name" placeholder="Tu nombre" required>
+    <input type="email" name="email" placeholder="Tu correo electrónico" required>
+    <textarea name="message" rows="4" placeholder="Cuéntanos lo que buscas..." required></textarea>
+    <button type="submit" class="btn-submit">Enviar mensaje</button>
+    <div id="form-feedback" class="form-feedback" aria-live="polite"></div>
+  </form>
+</section>
+
+</body>
+</html>
